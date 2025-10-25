@@ -1,0 +1,2 @@
+source pkgs/ap/hal/common/memory/ApConfig
+source pkgs/ap/hal/common/frame_buffer/ApConfig

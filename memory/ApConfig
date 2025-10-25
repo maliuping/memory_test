@@ -1,0 +1,26 @@
+config BUILD_AP_HAL_MEM
+	bool "Build AP memory HAL libs"
+	default n
+
+if BUILD_AP_HAL_MEM
+
+choice
+	prompt "AP memory type"
+
+config AP_MEM_USE_HEAPS
+	bool "Use DMA-BUF with AP HEAPS"
+
+config AP_MEM_USE_CMA
+	bool "Use DMA-BUF with CMA heap only"
+
+endchoice
+
+config AP_MEM_DEBUG
+	bool "enable debug of AP_MEM_DEBUG"
+	default n
+
+config BUILD_AP_HAL_MEM_TEST
+	bool "Build mem test tool"
+	default n
+
+endif

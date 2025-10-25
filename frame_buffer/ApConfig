@@ -1,0 +1,12 @@
+config BUILD_AP_HAL_FB
+	bool "Build AP FrameBuffer HAL libs"
+	select BUILD_AP_HAL_MEM
+	default n
+
+if BUILD_AP_HAL_FB
+
+config BUILD_AP_HAL_FB_TEST
+	bool "Build fb test tool"
+	default n
+
+endif
